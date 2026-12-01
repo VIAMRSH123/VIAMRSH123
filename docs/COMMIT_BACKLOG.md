@@ -23,7 +23,7 @@ Checked against sibling repos and `Viamrsh-Buyyani-Resume.pdf`.
 
 ## Queue
 
-- [ ] **P1 — Fix the tfs-suncons-website description.** The profile says "Next.js, Tailwind, GSAP".
+- [x] **P1 — Fix the tfs-suncons-website description.** The profile says "Next.js, Tailwind, GSAP".
       `tfs-suncons-website/package.json` has no `gsap` dependency and no source file imports it, and
       the repo README says "No animation library: motion is CSS" (the redesign of 22 Oct 2026).
       Replace GSAP with what the code uses (Next.js 16, React 19, Tailwind v4). Also flag to VB that
@@ -65,3 +65,4 @@ Checked against sibling repos and `Viamrsh-Buyyani-Resume.pdf`.
 ## Log
 
 2026-11-05 - AUDIT - docs: add commit backlog from claims audit
+2026-12-01 - P1 - docs: correct tfs-suncons-website stack in profile

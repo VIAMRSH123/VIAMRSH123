@@ -80,7 +80,7 @@ Drone-based emergency medicine delivery — modelling and evaluation study.
 
 **[tfs-suncons-website](https://github.com/VIAMRSH123/tfs-suncons-website)** &nbsp;`TypeScript`
 
-Corporate site for a Doha trading business. Next.js, Tailwind, GSAP.
+Corporate site for a Doha trading business. Next.js 16, React 19, Tailwind v4, with CSS-driven motion.
 
 </td>
 <td width="50%" valign="top">
